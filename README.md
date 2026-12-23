@@ -1,5 +1,7 @@
 # MazeSim v5 Studio
 
+**Live Demo:** [maze-quest-sim.vercel.app](https://maze-quest-sim.vercel.app)
+
 Browser-based 2D autonomous maze-solving robot simulator built with TypeScript, React, Vite, and Web Workers. Designed for prototyping, debugging, and comparing 2WD and 4WD differential-drive control algorithms before testing on physical hardware.
 
 ## Key Features
